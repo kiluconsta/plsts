@@ -320,3 +320,30 @@ Status codes: 4749×206, 179×200, 10×403, 5×404
 
 ---
 
+## 2026-11-23
+
+Checked 4,928 URLs · 21 dead (0.4%) · 24 entries removed from 14 playlist(s).
+
+| playlist | removed |
+| --- | ---: |
+| Longest_yet.m3u | 6 |
+| Boy-Love-to-Cum-full.m3u | 2 |
+| Gay-Cum-HD-Gaycumhd.m3u | 2 |
+| Gay-Men-Cum.m3u | 2 |
+| Manjuicepod.m3u | 2 |
+| hot-men-cum-sadandfag-2025-03-11-17_17_51.m3u | 2 |
+| Black-Men-Cum.m3u | 1 |
+| Bluesky.m3u | 1 |
+| CUM-WORLD-100K.m3u | 1 |
+| C_World.m3u | 1 |
+| Fullononechicago-2025-03-22-01_51_49.m3u | 1 |
+| GoonersNetwork.m3u | 1 |
+| MUSCLES-and-CUM-cummuscles-2025-03-11-17_50_57.m3u | 1 |
+| X3.m3u | 1 |
+
+Removed entries are kept in the matching `playlists/*.m3u.dead` file.
+
+Status codes: 4729×206, 178×200, 17×403, 4×404
+
+---
+
