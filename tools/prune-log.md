@@ -371,3 +371,28 @@ Status codes: 4713×206, 178×200, 8×403, 8×404
 
 ---
 
+## 2026-12-07
+
+Checked 4,891 URLs · 20 dead (0.4%) · 21 entries removed from 12 playlist(s).
+
+| playlist | removed |
+| --- | ---: |
+| Gay-Men-Cum.m3u | 5 |
+| CUM-WORLD-100K.m3u | 3 |
+| Man-Sex-Cum.m3u | 3 |
+| XMX.m3u | 2 |
+| Black-Men-Cum.m3u | 1 |
+| Boy-Love-to-Cum-full.m3u | 1 |
+| BroAssPhat.m3u | 1 |
+| CUM-LIKE-YOU-MEAN-IT.m3u | 1 |
+| Longest_yet.m3u | 1 |
+| Manjuicepod.m3u | 1 |
+| Mr.-BigStroke-mrbigstroke-2025-03-11-17_17_52.m3u | 1 |
+| POE.m3u | 1 |
+
+Removed entries are kept in the matching `playlists/*.m3u.dead` file.
+
+Status codes: 4693×206, 178×200, 15×404, 5×403
+
+---
+
