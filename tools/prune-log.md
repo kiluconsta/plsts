@@ -427,3 +427,26 @@ Status codes: 4623×206, 178×200, 65×403, 5×404
 
 ---
 
+## 2026-12-21
+
+Checked 4,801 URLs · 17 dead (0.4%) · 19 entries removed from 10 playlist(s).
+
+| playlist | removed |
+| --- | ---: |
+| notes.m3u | 5 |
+| Bluesky.m3u | 4 |
+| Boy-Love-to-Cum-full.m3u | 2 |
+| Gay-Men-Cum.m3u | 2 |
+| BOYS-LOVE-TO-CUM.m3u | 1 |
+| Black-Men-Cum.m3u | 1 |
+| Fullononechicago-2025-03-22-01_51_49.m3u | 1 |
+| GMC.m3u | 1 |
+| Longest_yet.m3u | 1 |
+| X3.m3u | 1 |
+
+Removed entries are kept in the matching `playlists/*.m3u.dead` file.
+
+Status codes: 4610×206, 174×200, 15×404, 2×403
+
+---
+
