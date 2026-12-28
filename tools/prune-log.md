@@ -450,3 +450,23 @@ Status codes: 4610×206, 174×200, 15×404, 2×403
 
 ---
 
+## 2026-12-28
+
+Checked 4,784 URLs · 29 dead (0.6%) · 30 entries removed from 7 playlist(s).
+
+| playlist | removed |
+| --- | ---: |
+| CUM-WORLD-100K.m3u | 15 |
+| Longest_yet.m3u | 4 |
+| cmrz.m3u | 4 |
+| Manjuicepod.m3u | 3 |
+| X3.m3u | 2 |
+| Gay-Men-Cum.m3u | 1 |
+| LPSG_Gooners_x_fuel.m3u | 1 |
+
+Removed entries are kept in the matching `playlists/*.m3u.dead` file.
+
+Status codes: 4581×206, 174×200, 18×403, 11×404
+
+---
+
